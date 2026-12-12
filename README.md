@@ -11,10 +11,10 @@
   <a href="https://linkedin.com/in/YOUR-LINKEDIN">
     <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://github.com/Abdullah-5iddiqui">
+  <a href="[https://github.com/Abdullah-5iddiqui](https://www.linkedin.com/feed/foryou/)">
     <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="mailto:YOUR-EMAIL@gmail.com">
+  <a href="[mailto:YOUR-EMAIL@gmail.com](https://mail.google.com/mail/u/0/#inbox)">
     <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
