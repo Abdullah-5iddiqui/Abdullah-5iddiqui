@@ -1,13 +1,16 @@
-<!-- Animated Gradient Wave Header -->
+<!-- Slim Animated Gradient Top Bar -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:0D9488,100:EC4899&height=210&section=header&text=Abdullah%20Siddiqui&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Deep%20Learning%20Engineer%20%7C%20Sukkur%20IBA%20University&descAlignY=60&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:0D9488,100:EC4899&height=110&section=header" width="100%" />
 </p>
 
-<!-- Animated Typing SVG -->
+<!-- BIG Animated Name -->
 <p align="center">
-  <a href="https://github.com/Abdullah-5iddiqui">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=70&lines=Building+Document-Grounded+RAG+%26+Deep+Learning+Systems+%F0%9F%A7%A0;Turning+Complex+AI+Research+into+Practical+Products+%F0%9F%9A%80" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=44&duration=2200&pause=2500&color=38BDF8&center=true&vCenter=true&repeat=true&width=780&height=70&lines=Abdullah+Siddiqui" alt="Abdullah Siddiqui" />
+</p>
+
+<!-- Animated Bio Beneath Name -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=2DD4BF&center=true&vCenter=true&multiline=true&repeat=true&width=780&height=65&lines=Exploring+the+intersection+of+AI+and+Software+Engineering+%F0%9F%9A%80;CS+Undergraduate+%40+Sukkur+IBA+%7C+Building+RAG+%26+Deep+Learning+Apps+%F0%9F%A7%A0" alt="Animated Bio" />
 </p>
 
 <!-- Social Badges -->
@@ -35,7 +38,7 @@ class AbdullahSiddiqui:
     location   = "Pakistan"
     interests  = ["Deep Learning", "RAG Systems", "NLP", "Full-Stack AI Apps"]
     currently  = "Building document-grounded RAG with evidence-based abstention"
-    motto      = "Exploring AI & Software Engineering — one experiment at a time 🚀"
+    motto      = "Turning complex problems into practical solutions 🚀"
 ```
 
 ---
@@ -83,10 +86,4 @@ class AbdullahSiddiqui:
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Abdullah-5iddiqui&theme=tokyonight&hide_border=true&border_radius=12" />
-</p>
-
-<!-- Animated Gradient Wave Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,50:0D9488,100:4F46E5&height=110&section=footer" width="100%" />
-</p>
+  <img src="https://streak-stats.demolab.com?user=Abdullah-5iddiqui&theme=tokyonight&hide_border=true&border_radius=12"
